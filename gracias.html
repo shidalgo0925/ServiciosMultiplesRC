@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es-PA">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="format-detection" content="telephone=yes">
+  <title>Solicitud recibida | Servicios Múltiples RC</title>
+  <meta name="description" content="Hemos recibido su solicitud de servicio. Nuestro equipo se comunicará con usted pronto.">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="canonical" href="https://serviciosmultiplesrc.site/gracias.html">
+  <meta property="og:title" content="Solicitud recibida | Servicios Múltiples RC">
+  <meta property="og:description" content="Hemos recibido su solicitud de servicio. Nuestro equipo se comunicará con usted pronto.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://serviciosmultiplesrc.site/gracias.html">
+  <meta property="og:image" content="https://serviciosmultiplesrc.site/assets/img/gallery/hero-plomeria.jpg">
+  <meta property="og:locale" content="es_PA">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Solicitud recibida | Servicios Múltiples RC">
+  <meta name="twitter:description" content="Hemos recibido su solicitud de servicio. Nuestro equipo se comunicará con usted pronto.">
+  <meta name="twitter:image" content="https://serviciosmultiplesrc.site/assets/img/gallery/hero-plomeria.jpg">
+  <meta name="theme-color" content="#1a4d8f">
+  <link rel="icon" type="image/png" href="assets/img/logo-header.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+  <div class="thank-you-page" style="min-height:100vh;display:flex;align-items:center;justify-content:center;padding:2rem;background:var(--bg)">
+    <div class="thank-you-card" style="max-width:480px;text-align:center;padding:2.5rem;background:#fff;border:1px solid var(--border);border-radius:var(--radius-lg);box-shadow:var(--shadow-lg)">
+      <h1 style="font-family:var(--font-display)">¡Solicitud recibida!</h1>
+      <p>Referencia: <strong id="ticket-display">#RC-0000</strong></p>
+      <p style="color:var(--text-secondary)">Le contactaremos pronto para coordinar su servicio.</p>
+      <a class="btn btn-secondary" id="wa-link" href="#" target="_blank" rel="noopener">Ir a WhatsApp</a>
+      <a class="btn btn-outline" href="index.html" style="margin-top:.75rem;display:inline-flex">Volver al inicio</a>
+    </div>
+  </div>
+  <script src="js/config.js"></script>
+  <script>
+    (function(){
+      var p=new URLSearchParams(location.search);
+      var id=p.get('id')||sessionStorage.getItem('rc_last_ticket')||'RC-0000';
+      document.getElementById('ticket-display').textContent='#'+id;
+      var wa=sessionStorage.getItem('rc_wa_url');
+      if(wa) document.getElementById('wa-link').href=wa;
+    })();
+  </script>
+</body></html>

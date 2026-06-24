@@ -1,0 +1,5 @@
+node_modules/
+__pycache__/
+*.pyc
+api/smtp.env
+.DS_Store

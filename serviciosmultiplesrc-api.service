@@ -1,0 +1,14 @@
+[Unit]
+Description=Servicios Multiples RC Lead API
+After=network.target
+
+[Service]
+User=ubuntu
+WorkingDirectory=/home/ubuntu/ServiciosMultiplesRC/api
+EnvironmentFile=-/home/ubuntu/ServiciosMultiplesRC/api/smtp.env
+Environment="PATH=/home/ubuntu/.local/bin:/usr/bin"
+ExecStart=/home/ubuntu/.local/bin/gunicorn -w 1 -b 127.0.0.1:5002 app:app
+Restart=always
+
+[Install]
+WantedBy=multi-user.target
